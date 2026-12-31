@@ -81,7 +81,7 @@ function render(){const s=stock(data);
   <button class="pri" data-exp="xlsx">Exportar Excel</button> <button data-exp="csv">Exportar CSV</button>
   <h2>Importar movimientos</h2><p>Excel o CSV del Drive. <b>Reemplaza</b> los movimientos cargados acá.</p><input type="file" id="imp" accept=".xlsx,.csv">`;
  $('main').innerHTML=h;
- const sj=get('logo_sj');$('#lSJ').innerHTML=(sj?`<img src="${sj}" alt="San José">`:'<span class="ph">Logo</span>')+'<input type="file" accept="image/*" hidden data-logo="sj">';
+ const sj=get('logo_sj')||'logo-san-jose.png';$('#lSJ').innerHTML=(sj?`<img src="${sj}" alt="San José">`:'<span class="ph">Logo</span>')+'<input type="file" accept="image/*" hidden data-logo="sj">';
  $('#lAgro').src=get('logo_agro')||LOGO}
 function nuevo(i){const et=[[G],[H,M],[G,H,M],[H],[M]][i],sx=i==3?['Hembra']:i==4?['Macho']:['Hembra','Macho'];
  const inp=(n,l,extra='')=>`<label>${l}<input name="${n}" ${extra}></label>`,sel=(n,l,a)=>`<label>${l}<select name="${n}">${a.map(x=>'<option>'+x).join('')}</select></label>`;
